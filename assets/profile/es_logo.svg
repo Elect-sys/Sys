@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <!-- Deep Obsidian Architectural Base -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1814"/>
+      <stop offset="55%" stop-color="#0E0D0B"/>
+      <stop offset="100%" stop-color="#050504"/>
+    </linearGradient>
+
+    <!-- Warm Core Radial Energy Glow -->
+    <radialGradient id="coreGlow" cx="256" cy="256" r="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F37321" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#F94614" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0E0D0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Brushed Architectural Frame Metallic Gradient -->
+    <linearGradient id="frameGrad" x1="24" y1="24" x2="488" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE1A8"/>
+      <stop offset="30%" stop-color="#F9AB43"/>
+      <stop offset="68%" stop-color="#F37321"/>
+      <stop offset="100%" stop-color="#8A320C"/>
+    </linearGradient>
+
+    <!-- Crisp Titanium-White Monogram Gradient -->
+    <linearGradient id="metalWhite" x1="116" y1="130" x2="396" y2="382" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#ECE8E1"/>
+      <stop offset="100%" stop-color="#BFB8AE"/>
+    </linearGradient>
+
+    <!-- Electric Plasma Bolt Gradient -->
+    <linearGradient id="boltGrad" x1="256" y1="78" x2="256" y2="434" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="25%" stop-color="#F9AB43"/>
+      <stop offset="70%" stop-color="#F37321"/>
+      <stop offset="100%" stop-color="#F94614"/>
+    </linearGradient>
+
+    <filter id="orangeBloom" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.78"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Dark Architectural Plate -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" fill="url(#coreGlow)"/>
+
+  <!-- Precision Blueprint Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1">
+    <line x1="128" y1="24" x2="128" y2="488"/>
+    <line x1="256" y1="24" x2="256" y2="488"/>
+    <line x1="384" y1="24" x2="384" y2="488"/>
+    <line x1="24" y1="128" x2="488" y2="128"/>
+    <line x1="24" y1="256" x2="488" y2="256"/>
+    <line x1="24" y1="384" x2="488" y2="384"/>
+  </g>
+
+  <!-- Chamfered Octagon Bevel Frame -->
+  <polygon points="86,22 426,22 490,86 490,426 426,490 86,490 22,426 22,86"
+           fill="#12100D" fill-opacity="0.88" stroke="url(#frameGrad)" stroke-width="6"/>
+  <polygon points="100,40 412,40 472,100 472,412 412,472 100,472 40,412 40,100"
+           stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- Four Corner Square Power Nodes -->
+  <rect x="36" y="36" width="14" height="14" fill="#FFFFFF"/>
+  <rect x="462" y="36" width="14" height="14" fill="#F37321"/>
+  <rect x="36" y="462" width="14" height="14" fill="#F37321"/>
+  <rect x="462" y="462" width="14" height="14" fill="#FFFFFF"/>
+
+  <!-- Smart KNX/BMS Circuit Bus Traces & Terminal Pads -->
+  <g stroke="#F37321" stroke-opacity="0.65" stroke-width="3.5" stroke-linecap="square">
+    <polyline points="40,186 78,186 100,164"/>
+    <polyline points="40,326 78,326 100,348"/>
+    <polyline points="472,186 434,186 412,164"/>
+    <polyline points="472,326 434,326 412,348"/>
+  </g>
+  <g fill="#F9AB43">
+    <rect x="95" y="159" width="10" height="10"/>
+    <rect x="95" y="343" width="10" height="10"/>
+    <rect x="407" y="159" width="10" height="10"/>
+    <rect x="407" y="343" width="10" height="10"/>
+  </g>
+
+  <!-- Subtle Technical Power Rings Behind Central Core -->
+  <circle cx="256" cy="256" r="148" stroke="#F37321" stroke-opacity="0.26" stroke-width="2.5" stroke-dasharray="16 10"/>
+  <circle cx="256" cy="256" r="126" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Sculpted Architectural "E" (Left Monolith) -->
+  <g filter="url(#softShadow)">
+    <path d="M114 130 H214 L198 164 H150 V238 H194 L180 272 H150 V348 H200 L184 382 H114 Z"
+          fill="url(#metalWhite)"/>
+    <rect x="114" y="130" width="10" height="252" fill="#FFFFFF" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Sculpted Architectural "S" (Right Monolith) -->
+  <g filter="url(#softShadow)">
+    <path d="M298 130 H398 V164 H334 V238 H398 V382 H296 L312 348 H362 V272 H298 Z"
+          fill="url(#metalWhite)"/>
+    <rect x="388" y="238" width="10" height="144" fill="#FFFFFF" fill-opacity="0.32"/>
+    <rect x="298" y="130" width="10" height="142" fill="#FFFFFF" fill-opacity="0.32"/>
+  </g>
+
+  <!-- Obsidian Cutout Halo Behind Bolt for Crisp 3D Separation -->
+  <polygon points="292,70 198,270 248,270 214,442 322,222 268,222"
+           fill="#0E0D0B" stroke="#0E0D0B" stroke-width="12" stroke-linejoin="miter"/>
+
+  <!-- Central High-Voltage Electric Plasma Lightning Core -->
+  <g filter="url(#orangeBloom)">
+    <polygon points="288,78 206,264 254,264 222,434 312,228 262,228"
+             fill="url(#boltGrad)"/>
+  </g>
+  <!-- Crisp Inner Light Facet -->
+  <polygon points="280,104 222,252 261,252 238,390 294,241 255,241"
+           fill="#FFF7DF" fill-opacity="0.58"/>
+</svg>

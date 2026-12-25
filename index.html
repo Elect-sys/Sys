@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Electrical Systems — الخدمات الكهربائية والأنظمة الذكية (KNX, DALI, BMS, لوحات الكنترول، التأريض، IT Networks) مع ملف المشرف أحمد مهران جبريل غرابيل." />
+  <meta name="theme-color" content="#0E0D0B" />
+  <title>Electrical Systems | الخدمات الكهربائية والأنظمة الذكية — أحمد مهران غرابيل</title>
+
+  <link rel="icon" type="image/png" href="assets/profile/es_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated High-Voltage Background Lightning Layer -->
+  <canvas id="lightningCanvas" class="lightning-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===================== HEADER (Clean Non-Duplicated Navigation) ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="brand-mark" data-open-page="home" aria-label="Electrical Systems Home">
+        <div class="brand-logo-wrap">
+          <img src="assets/profile/es_logo.png" alt="Electrical Systems Brand Emblem" />
+        </div>
+        <div class="brand-wordmark">
+          <span class="brand-stack"><span>Electrical</span><span>Systems</span></span>
+          <span class="brand-role" data-i18n="brand.role">بإشراف: أحمد مهران غرابيل · مشرف كهرباء أول</span>
+        </div>
+      </button>
+
+      <nav class="segmented-bar" aria-label="Primary Navigation">
+        <div class="nav-links">
+          <button type="button" class="active" data-open-page="home" data-i18n="nav.home">الخدمات</button>
+          <button type="button" data-open-page="pricing" data-i18n="nav.pricing">الأسعار</button>
+          <button type="button" class="nav-profile-pill" data-open-page="about" data-i18n="nav.about">البروفايل والاعتماد</button>
+          <button type="button" data-open-page="experience" data-i18n="nav.experience">الخبرات</button>
+          <button type="button" data-open-page="certificates" data-i18n="nav.certificates">الشهادات</button>
+          <button type="button" data-open-page="skills" data-i18n="nav.skills">المهارات والمؤهل</button>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang-switch="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
+        </div>
+
+        <a href="https://wa.me/201080074617" target="_blank" rel="noopener" class="header-cta">
+          <span data-i18n="nav.cta">واتساب مباشر</span>
+          <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <!-- Mobile Controls -->
+      <div class="mobile-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher mobile">
+          <button type="button" class="lang-btn" data-lang-switch="ar" aria-pressed="true">AR</button>
+          <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (No duplicates) -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button type="button" data-open-page="home" data-i18n="nav.home">الخدمات</button>
+    <button type="button" data-open-page="pricing" data-i18n="nav.pricing">الأسعار</button>
+    <button type="button" class="nav-profile-pill" data-open-page="about" data-i18n="nav.about">البروفايل والاعتماد</button>
+    <button type="button" data-open-page="experience" data-i18n="nav.experience">الخبرات</button>
+    <button type="button" data-open-page="certificates" data-i18n="nav.certificates">الشهادات</button>
+    <button type="button" data-open-page="skills" data-i18n="nav.skills">المهارات والمؤهل</button>
+    <a href="https://wa.me/201080074617" target="_blank" rel="noopener" class="drawer-cta">
+      <span data-i18n="nav.cta">واتساب مباشر</span>
+      <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <main>
+
+    <!-- =====================================================================
+         PAGE 1: HOME — TOP SERVICES TABLE + HERO + PAGE DIRECTORY BUTTONS
+         ===================================================================== -->
+    <section class="page-panel" id="page-home" data-page="home">
+
+      <!-- 1A. HERO BANNER (Full-Frame Glass Villa with Overlay Details Inside Bottom) -->
+      <div class="hero" id="top">
+        <div class="container">
+          <div class="hero-showcase-frame wm-host">
+            <img src="assets/profile/hero_pavilion.jpg" class="hero-bg-photo" alt="Electrical Systems architectural lighting & power villa facade" />
+            <div class="hero-beam hero-beam--start" aria-hidden="true"></div>
+            <div class="hero-beam hero-beam--end" aria-hidden="true"></div>
+            <div class="wm-overlay hero-wm">
+              <img src="assets/profile/es_logo.png" alt="" />
+              <span>ELECTRICAL SYSTEMS</span>
+            </div>
+
+            <div class="hero-bottom-overlay">
+              <div class="hero-bottom-grid">
+                <div>
+                  <div class="hero-eyebrow">
+                    <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                    <span data-i18n="hero.badge">معتمد — وزارة الطاقة السعودية</span>
+                    <span class="hero-eyebrow-sep">·</span>
+                    <span class="en-term">electrical-systems.org</span>
+                  </div>
+                  <h1 class="hero-title" id="heroTitle">
+                    <span class="hero-slogan" data-i18n-html="hero.slogan">نُضيء عالمك<br /><span class="en-term" style="font-size:0.54em;color:#f37321;">Powering Your World</span></span>
+                    <span class="hero-person-name" data-i18n="hero.leadSupervisorLine">تحت إشراف: أحمد مهران جبريل غرابيل — مشرف كهرباء أول</span>
+                  </h1>
+                </div>
+
+                <div class="hero-right-col">
+                  <p class="hero-lead-tagline" data-i18n="hero.leadTagline">
+                    Expert electrical engineering and precision installations
+                  </p>
+                  <p class="hero-bio" data-i18n="hero.servicesSummary">
+                    خدمات هندسية متكاملة في تركيب وبرمجة الأنظمة الذكية (KNX, DALI, BMS)، لوحات القوى والكنترول، الإنارة المعمارية، التأريض والصواعق، وشبكات IT/ELV بأسعار واضحة.
+                  </p>
+                  <div class="hero-actions">
+                    <button type="button" class="btn btn-orange" data-open-page="pricing">
+                      <span data-i18n="hero.btnPricing">الدخول لصفحة الأسعار (100–150 ج.م/ساعة)</span>
+                      <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+                    </button>
+                    <button type="button" id="printAtsBtnHero" class="btn btn-white">
+                      <span data-i18n="hero.btnPrint">طباعة السيرة الذاتية / حفظ ATS PDF</span>
+                      <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1B. TOP SERVICES TABLE RIGHT ON THE HOME PAGE (With Links to Pricing Page!) -->
+      <section class="pricing-section" id="homeServicesTableSection" aria-labelledby="homeTableTitle" style="padding-block: 64px 72px; border-block-start: 1px dashed var(--border-orange);">
+        <div class="container">
+          <div class="pricing-header reveal in-view">
+            <div>
+              <div class="section-kicker">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="homeTable.kicker">جدول الخدمات بالصور</span>
+              </div>
+              <h2 class="section-heading-light" id="homeTableTitle" data-i18n="homeTable.title">جدول الأعمال والخدمات الكهربائية</h2>
+              <p class="section-subtitle-light" data-i18n="homeTable.subtitle">
+                معرض الخدمات والأجهزة مباشرة في الصفحة الرئيسية — اضغط على أي خدمة للدخول إلى صفحة الأسعار التفصيلية أو لمعاينة الجهاز.
+              </p>
+            </div>
+
+            <button type="button" class="btn btn-orange" data-open-page="pricing">
+              <span data-i18n="homeTable.openPricingPage">فتح صفحة الأسعار الكاملة ←</span>
+              <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <div class="pricing-table-wrap">
+            <table class="pricing-table">
+              <thead>
+                <tr>
+                  <th data-i18n="pricing.colPhoto">صورة الجهاز / الخدمة</th>
+                  <th data-i18n="pricing.colWork">الخدمة والأعمال المنفّذة</th>
+                  <th data-i18n="pricing.colCat">التصنيف</th>
+                  <th data-i18n="homeTable.colPricingLink">صفحة الأسعار</th>
+                </tr>
+              </thead>
+              <tbody id="homeServicesTableBody">
+                <!-- Populated dynamically by script.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1C. DEDICATED SECTION PAGES DIRECTORY (Buttons opening each item's dedicated page) -->
+      <section class="promo-section" aria-labelledby="directoryTitle" style="padding-block: 72px 92px;">
+        <div class="container">
+          <div class="section-kicker">
+            <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+            <h2 id="directoryTitle" data-i18n="directory.kicker">صفحات البروفايل والبنود المتخصصة</h2>
+          </div>
+          <p class="hero-bio" data-i18n="directory.subtitle">
+            تصفّح كل بند في صفحته المستقلة: صفحة الأسعار التفصيلية، ملف المشرف والاعتماد الرسمي، سجل الخبرات (12 مشروعاً)، معرض الشهادات والدورات، والمهارات والمؤهل الدراسي.
+          </p>
+
+          <div class="hub-cards-grid" id="directoryGrid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- =====================================================================
+         PAGE 2: PRICING PAGE (Detailed Hourly Rates 150 / 100 EGP + Showcase)
+         ===================================================================== -->
+    <section class="page-panel" id="page-pricing" data-page="pricing" hidden>
+      <div class="page-top-strip">
+        <div class="container page-top-inner">
+          <button type="button" class="btn btn-white" data-open-page="home">
+            <span data-i18n="common.backHome">← العودة إلى الصفحة الرئيسية (جدول الخدمات)</span>
+          </button>
+          <div class="pricing-legend">
+            <div class="rate-pill">
+              <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+              <span data-i18n-html="pricing.legend150">الأنظمة الذكية واللوحات والفحص: <strong>150 ج.م / ساعة</strong></span>
+            </div>
+            <div class="rate-pill">
+              <span class="sq-marker sq-marker--white" aria-hidden="true"></span>
+              <span data-i18n-html="pricing.legend100">تركيب الإنارة والتأسيس والصيانة: <strong>100 ج.م / ساعة</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Cards Grid on Orange Gradient (wh-1432 centerpiece) -->
+      <section class="services-showcase" aria-labelledby="pricingCardsTitle">
+        <div class="container">
+          <div class="experience-header">
+            <h2 class="section-heading-dark" id="pricingCardsTitle" data-i18n="services.title">حلول هندسية لكل دائرة كهربائية</h2>
+            <p class="section-subtitle-dark" data-i18n="services.subtitle">
+              الأعمال الهندسية المصوّرة مع تسعير الساعة المباشر وإمكانية الحجز الفوري عبر واتساب.
+            </p>
+          </div>
+
+          <div class="services-cards-grid" id="servicesCardsGrid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Interactive Pricing Table -->
+      <section class="pricing-section" aria-labelledby="pricingTableTitle">
+        <div class="container">
+          <div class="pricing-header">
+            <div>
+              <div class="section-kicker">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="pricing.kicker">جدول الأسعار بالساعة</span>
+              </div>
+              <h2 class="section-heading-light" id="pricingTableTitle" data-i18n="pricing.title">الخدمات المصوّرة والتسعير الكامل</h2>
+            </div>
+          </div>
+
+          <div class="certs-filter-bar" id="pricingFilterBar" role="tablist" aria-label="Filter pricing by category">
+            <!-- Populated dynamically by script.js -->
+          </div>
+
+          <div class="pricing-table-wrap">
+            <table class="pricing-table">
+              <thead>
+                <tr>
+                  <th data-i18n="pricing.colPhoto">صورة الجهاز / الخدمة</th>
+                  <th data-i18n="pricing.colWork">الخدمة والأعمال المنفّذة</th>
+                  <th data-i18n="pricing.colCat">التصنيف</th>
+                  <th data-i18n="pricing.colRate">التسعير</th>
+                  <th data-i18n="pricing.colAction">الطلب</th>
+                </tr>
+              </thead>
+              <tbody id="pricingTableBody">
+                <!-- Populated dynamically by script.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pricing-footnote">
+            <span data-i18n="pricing.footnote">ملاحظة: الأسعار المعروضة لأعمال الإشراف الفني والتنفيذ بالساعة داخل نطاق العمل؛ وتتوفر تسعيرات مقطوعة (مقايسة / متر / نقطة) للمشاريع المتكاملة والفلل والمباني التجارية.</span>
+            <a href="https://wa.me/201080074617" target="_blank" rel="noopener" class="btn btn-orange" style="min-height: 40px;">
+              <span data-i18n="pricing.requestQuote">اطلب مقايسة لمشروعك</span>
+              <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- =====================================================================
+         PAGE 3: SUPERVISOR PROFILE & OFFICIAL APPROVAL
+         ===================================================================== -->
+    <section class="page-panel" id="page-about" data-page="about" hidden>
+      <div class="page-top-strip">
+        <div class="container page-top-inner">
+          <button type="button" class="btn btn-white" data-open-page="home">
+            <span data-i18n="common.backHome">← العودة إلى الصفحة الرئيسية (جدول الخدمات)</span>
+          </button>
+          <div class="hero-actions">
+            <a href="assets/cv.pdf" download id="cvDownloadBtn" class="btn btn-orange" style="min-height: 42px; padding: 0 16px;">
+              <span data-i18n="hero.btnCv">تحميل السيرة الذاتية (PDF)</span>
+            </a>
+            <button type="button" id="printAtsBtn" class="btn btn-outline-light" style="min-height: 42px; padding: 0 16px;">
+              <span data-i18n="hero.btnPrintShort">حفظ ATS PDF</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="about-section" id="about" aria-labelledby="aboutTitle">
+        <div class="container">
+          <div class="about-grid">
+            <div>
+              <div class="section-kicker">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <h2 id="aboutTitle" data-i18n="about.kicker">نبذة عني والاعتمادات</h2>
+              </div>
+
+              <h1 style="font-size: 1.55rem; line-height: 1.3; margin-block-end: 8px;" data-i18n="hero.name">أحمد مهران جبريل غرابيل</h1>
+              <p style="color: var(--accent-orange); font-size: 0.92rem; font-weight: 600;" data-i18n="hero.title">مشرف كهرباء أول / مراقب كهرباء (Senior Electrical Supervisor)</p>
+
+              <div class="about-side-meta">
+                <div class="meta-row">
+                  <span class="meta-label" data-i18n="personal.locationLabel">الموقع الحالي</span>
+                  <span class="meta-value" data-i18n="personal.locationValue">مصر / المملكة العربية السعودية (خبرة عمل في مصر والسعودية والكويت)</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label" data-i18n="personal.nationalityLabel">الجنسية وتاريخ الميلاد</span>
+                  <span class="meta-value" data-i18n="personal.nationalityValue">مصري · 20 يناير 1988</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label" data-i18n="personal.maritalLabel">الحالة الاجتماعية</span>
+                  <span class="meta-value" data-i18n="personal.maritalValue">متزوج</span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label" data-i18n="personal.phonesLabel">الهاتف / واتساب</span>
+                  <span class="meta-value">
+                    <a href="tel:+201080074617" class="tel-ltr">01080074617</a> ·
+                    <a href="tel:+966575451198" class="tel-ltr">00966575451198</a>
+                  </span>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label" data-i18n="personal.emailsLabel">البريد الإلكتروني</span>
+                  <span class="meta-value">
+                    <a href="mailto:ahmed.mahran@electrical-systems.org" class="en-term">ahmed.mahran@electrical-systems.org</a><br />
+                    <a href="mailto:Ahmad.m.ghrabil@gmail.com" class="en-term">Ahmad.m.ghrabil@gmail.com</a><br />
+                    <a href="mailto:elect.systms@gmail.com" class="en-term">elect.systms@gmail.com</a><br />
+                    <a href="mailto:elec.systems@gmail.com" class="en-term">elec.systems@gmail.com</a><br />
+                    <a href="mailto:ahmad.m.gh@outlook.sa" class="en-term">ahmad.m.gh@outlook.sa</a>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p class="about-statement" data-i18n-html="about.summary">
+                <strong>مشرف كهرباء ومقاولات بخبرة ميدانية تتجاوز 15 عاماً</strong> في الإشراف المباشر وتنفيذ الأعمال الكهربائية للمشاريع السكنية والتجارية والحكومية والبنية التحتية في مصر والمملكة العربية السعودية ودولة الكويت. متخصص في التركيب والتشغيل والصيانة وأنظمة التحكم الذكية (<span class="en-term">KNX, DALI, BMS</span>) وشبكات تكنولوجيا المعلومات (<span class="en-term">IT Networks</span>)، مع خبرة عملية في حصر الكميات والمواد، قراءة المخططات التنفيذية (<span class="en-term">Shop Drawings</span>)، إدارة فرق العمل ومقاولي الباطن، وتطبيق معايير الجودة والسلامة (<span class="en-term">QA/QC</span>).
+              </p>
+
+              <!-- Official Approval Spotlight Card -->
+              <article class="approval-spotlight">
+                <div class="approval-thumb wm-host" data-open-doc="approval-moe" role="button" tabindex="0" aria-label="Preview Ministry of Energy Approval">
+                  <img src="assets/approvals/ministry_of_energy_approval.jpg" alt="نموذج اعتماد وزارة الطاقة السعودية والمجموعة الاستشارية" />
+                  <div class="wm-overlay wm-overlay--subtle">
+                    <img src="assets/profile/es_logo.png" alt="" />
+                    <span>ELECTRICAL SYSTEMS</span>
+                  </div>
+                </div>
+                <div class="approval-content">
+                  <div>
+                    <div class="approval-head">
+                      <div>
+                        <div class="approval-tag">
+                          <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                          <span data-i18n="approval.tag">اعتماد رسمي موثق</span>
+                        </div>
+                        <h3 class="approval-title" data-i18n="approval.title">اعتماد مشرف كهرباء — وزارة الطاقة السعودية والمجموعة الاستشارية</h3>
+                      </div>
+                      <button type="button" class="sq-arrow-badge" data-open-doc="approval-moe" aria-label="View approval image">↗</button>
+                    </div>
+                    <p class="approval-desc" data-i18n="approval.desc">
+                      تاريخ الاعتماد: 10 يناير 2023؛ وتقييم اعتماد فريق مقاول لعقد MEAC-23-045 بالمنطقة الشرقية (مشروع تجهيز وتأثيث مبنى وزارة الطاقة بالظهران — شركة وجا): التقييم العام جيد جداً / مناسب.
+                    </p>
+                  </div>
+                  <div class="approval-actions">
+                    <button type="button" class="btn btn-dark" data-open-doc="approval-moe">
+                      <span data-i18n="actions.previewDoc">معاينة المستند الرسمي</span>
+                      <span class="sq-marker sq-marker--white" aria-hidden="true"></span>
+                    </button>
+                    <a href="assets/pdfs/ministry_of_energy_approval.pdf" target="_blank" rel="noopener" class="btn btn-outline-light" style="color: var(--text-dark); border-color: var(--border-light);">
+                      <span data-i18n="actions.openPdf">عرض PDF الأصلي</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <div class="hero-actions">
+                <a href="assets/cover-letter.pdf" target="_blank" rel="noopener" class="btn btn-outline-light">
+                  <span data-i18n="about.coverLetter">خطاب التقديم (Cover Letter PDF)</span>
+                </a>
+                <a href="assets/cv-en.pdf" target="_blank" rel="noopener" id="altCvLink" class="btn btn-outline-light">
+                  <span data-i18n="hero.btnCvEn">السيرة الإنجليزية (EN PDF)</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- =====================================================================
+         PAGE 4: WORK EXPERIENCE & PROJECTS (12 Roles across EG, KSA, KW)
+         ===================================================================== -->
+    <section class="page-panel" id="page-experience" data-page="experience" hidden>
+      <div class="page-top-strip">
+        <div class="container page-top-inner">
+          <button type="button" class="btn btn-white" data-open-page="home">
+            <span data-i18n="common.backHome">← العودة إلى الصفحة الرئيسية (جدول الخدمات)</span>
+          </button>
+          <button type="button" class="btn btn-orange" data-open-page="certificates">
+            <span data-i18n="nav.certificates">الشهادات</span>
+            <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <section class="experience-section" id="experience" aria-labelledby="expTitle">
+        <div class="container">
+          <div class="experience-header">
+            <h2 class="section-heading-dark" id="expTitle" data-i18n="exp.title">الخبرات العملية والمشاريع</h2>
+            <p class="section-subtitle-dark" data-i18n="exp.subtitle">
+              سجل ميداني موثّق يمتد عبر مصر والمملكة العربية السعودية ودولة الكويت، مع ربط كل خبرة بشهادة الخبرة أو الاعتماد المستخرج لها متى توفّر.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="expFilterBar" role="tablist" aria-label="Filter experience by country">
+            <!-- Populated dynamically by script.js -->
+          </div>
+
+          <div class="experience-grid" id="experienceGrid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- =====================================================================
+         PAGE 5: CERTIFICATES, COURSES & DOCUMENTS GALLERY
+         ===================================================================== -->
+    <section class="page-panel" id="page-certificates" data-page="certificates" hidden>
+      <div class="page-top-strip">
+        <div class="container page-top-inner">
+          <button type="button" class="btn btn-white" data-open-page="home">
+            <span data-i18n="common.backHome">← العودة إلى الصفحة الرئيسية (جدول الخدمات)</span>
+          </button>
+          <div class="certs-search-box">
+            <label for="certSearchInput" class="sr-only" data-i18n="certs.searchLabel">ابحث في الشهادات</label>
+            <input type="search" id="certSearchInput" data-i18n-placeholder="certs.searchPlaceholder" placeholder="ابحث باسم الشهادة أو الجهة أو السنة..." />
+          </div>
+        </div>
+      </div>
+
+      <section class="certs-section" id="certificates" aria-labelledby="certsTitle" style="padding-block-start: 48px;">
+        <div class="container">
+          <div class="certs-header">
+            <div>
+              <div class="section-kicker">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="certs.kicker">معرض تفاعلي للمستندات الأصلية</span>
+              </div>
+              <h2 class="section-heading-light" id="certsTitle" data-i18n="certs.title">الشهادات والدورات والاعتمادات</h2>
+              <p class="section-subtitle-light" data-i18n="certs.subtitle">
+                معاينة مكبّرة (Lightbox) لكل شهادة وخطاب خبرة واعتماد رسمي، مع إمكانية البحث والفلترة وفتح ملف PDF الأصلي مباشرة.
+              </p>
+            </div>
+          </div>
+
+          <div class="certs-filter-bar" id="certFilterBar" role="tablist" aria-label="Filter certificates by category">
+            <!-- Populated dynamically by script.js -->
+          </div>
+
+          <div class="certs-grid" id="certsGrid">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- =====================================================================
+         PAGE 6: SKILLS, EDUCATION & LANGUAGES
+         ===================================================================== -->
+    <section class="page-panel" id="page-skills" data-page="skills" hidden>
+      <div class="page-top-strip">
+        <div class="container page-top-inner">
+          <button type="button" class="btn btn-white" data-open-page="home">
+            <span data-i18n="common.backHome">← العودة إلى الصفحة الرئيسية (جدول الخدمات)</span>
+          </button>
+          <button type="button" class="btn btn-orange" data-open-page="about">
+            <span data-i18n="nav.about">البروفايل والاعتماد</span>
+            <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <section class="skills-section" id="skills" aria-labelledby="skillsTitle">
+        <div class="container">
+          <div class="skills-grid-top">
+            <div>
+              <div class="section-kicker">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="skills.kicker">معيار التنفيذ الهندسي</span>
+              </div>
+              <h2 class="skills-display-title" id="skillsTitle" data-i18n="skills.title">المهارات والكفاءات التقنية</h2>
+              <p class="skills-lead" data-i18n="skills.subtitle">
+                مزيج عملي يجمع بين الإشراف الميداني على شبكات القوى والتيار الخفيف، وأتمتة المباني الذكية، والأدوات الرقمية الحديثة لإدارة المشاريع والجودة.
+              </p>
+            </div>
+            <div class="pillar-bars">
+              <div class="pillar-bar">
+                <span class="sq-arrow-badge" aria-hidden="true">←</span>
+                <div class="pillar-bar-text">
+                  <span data-i18n="pillars.p1Title">اعتماد رسمي ومعايير QA/QC</span>
+                  <span class="pillar-bar-sub" data-i18n="pillars.p1Sub">معتمد من وزارة الطاقة السعودية والمجموعة الاستشارية</span>
+                </div>
+              </div>
+              <div class="pillar-bar">
+                <span class="sq-arrow-badge" aria-hidden="true">←</span>
+                <div class="pillar-bar-text">
+                  <span data-i18n="pillars.p2Title">الأنظمة الذكية وأتمتة المباني</span>
+                  <span class="pillar-bar-sub" data-i18n="pillars.p2Sub">KNX · DALI · BMS · PLC · IT Networks</span>
+                </div>
+              </div>
+              <div class="pillar-bar">
+                <span class="sq-arrow-badge" aria-hidden="true">←</span>
+                <div class="pillar-bar-text">
+                  <span data-i18n="pillars.p3Title">إدارة المواقع ومقاولي الباطن</span>
+                  <span class="pillar-bar-sub" data-i18n="pillars.p3Sub">حصر الكميات · المخططات التنفيذية · تسليم الاستشاري</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-cards" id="skillsCards">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </section>
+
+      <section class="education-section" id="education" aria-labelledby="eduTitle">
+        <div class="container">
+          <div class="edu-header">
+            <div class="section-kicker">
+              <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+              <span data-i18n="edu.kicker">التأهيل الأكاديمي واللغات</span>
+            </div>
+            <h2 class="section-heading-light" id="eduTitle" data-i18n="edu.title">المؤهل الدراسي واللغات</h2>
+          </div>
+
+          <div class="edu-grid">
+            <article class="edu-card">
+              <div class="edu-card-accent">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="edu.label">المؤهل الدراسي الأساسي</span>
+              </div>
+              <h3 class="edu-degree" data-i18n="edu.degree">
+                دبلوم المدارس الثانوية الفنية الصناعية (نظام 3 سنوات) — تخصص صيانة وإصلاح المعدات الكهربائية
+              </h3>
+              <p class="edu-school" data-i18n="edu.school">
+                مدرسة فوه الثانوية الصناعية، مصر · سنة التخرج: 2007
+              </p>
+              <div class="edu-thumb-row">
+                <div class="edu-thumb wm-host" data-open-doc="diploma-2007" role="button" tabindex="0" aria-label="Preview 2007 Diploma">
+                  <img src="assets/diploma/industrial_diploma_2007.jpg" alt="شهادة دبلوم المدارس الثانوية الفنية الصناعية 2007" />
+                  <div class="wm-overlay wm-overlay--subtle">
+                    <img src="assets/profile/es_logo.png" alt="" />
+                    <span>ELECTRICAL SYSTEMS</span>
+                  </div>
+                </div>
+                <div class="hero-actions">
+                  <button type="button" class="btn btn-white" data-open-doc="diploma-2007">
+                    <span data-i18n="actions.previewDiploma">معاينة شهادة الدبلوم</span>
+                    <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+                  </button>
+                  <a href="assets/pdfs/industrial_diploma_2007.pdf" target="_blank" rel="noopener" class="btn btn-outline-light">
+                    <span data-i18n="actions.openPdf">عرض PDF الأصلي</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-card-accent">
+                <span class="sq-marker sq-marker--orange" aria-hidden="true"></span>
+                <span data-i18n="langs.label">الكفاءات اللغوية</span>
+              </div>
+
+              <div class="lang-list">
+                <div class="lang-item">
+                  <div class="lang-row">
+                    <span class="lang-name" data-i18n="langs.arName">العربية</span>
+                    <span class="lang-level" data-i18n="langs.arLevel">اللغة الأم (ممتاز)</span>
+                  </div>
+                  <div class="lang-meter" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                    <div class="lang-meter-fill" style="width: 100%;"></div>
+                  </div>
+                  <p class="lang-note" data-i18n="langs.arNote">إجادة كاملة في المخاطبات الرسمية، التقارير الفنية، وإدارة فرق العمل.</p>
+                </div>
+
+                <div class="lang-item">
+                  <div class="lang-row">
+                    <span class="lang-name" data-i18n="langs.enName">الإنجليزية</span>
+                    <span class="lang-level" data-i18n="langs.enLevel">متوسط إلى جيد جداً (B2)</span>
+                  </div>
+                  <div class="lang-meter" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                    <div class="lang-meter-fill" style="width: 78%;"></div>
+                  </div>
+                  <p class="lang-note" data-i18n="langs.enNote">متوسط إلى جيد جداً في المصطلحات الفنية وقراءة المخططات (شهادات B2 في الإنجليزية للأعمال).</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER (Zero Duplicate Menu Links — Contact & Deploy Only) ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top-row">
+        <button type="button" class="brand-mark" data-open-page="home">
+          <div class="brand-logo-wrap">
+            <img src="assets/profile/es_logo.png" alt="Electrical Systems Logo" />
+          </div>
+          <div class="brand-wordmark">
+            <span class="brand-stack"><span>Electrical</span><span>Systems</span></span>
+            <span class="brand-role" data-i18n="brand.role">بإشراف: أحمد مهران غرابيل · مشرف كهرباء أول</span>
+          </div>
+        </button>
+
+        <div class="footer-quick-channels">
+          <a href="https://wa.me/966575451198" target="_blank" rel="noopener">WhatsApp (KSA)</a>
+          <a href="mailto:ahmed.mahran@electrical-systems.org">Official Mail</a>
+          <a href="mailto:elec.systems@gmail.com">Gmail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-card-wrap">
+      <div class="footer-contact-card">
+        <span class="corner-sq tl" aria-hidden="true"></span>
+        <span class="corner-sq tr" aria-hidden="true"></span>
+        <span class="corner-sq bl" aria-hidden="true"></span>
+        <span class="corner-sq br" aria-hidden="true"></span>
+
+        <div class="footer-field">
+          <span class="footer-field-label" data-i18n="footer.locationLabel">الموقع:</span>
+          <div class="footer-contact-list">
+            <span data-i18n="personal.locationValue">مصر / المملكة العربية السعودية (خبرة عمل في مصر والسعودية والكويت)</span>
+          </div>
+        </div>
+
+        <div class="footer-field">
+          <span class="footer-field-label" data-i18n="footer.contactsLabel">التواصل المباشر:</span>
+          <div class="footer-contact-list">
+            <a href="tel:+201080074617" class="tel-ltr">01080074617 (Egypt / WhatsApp)</a>
+            <a href="tel:+966575451198" class="tel-ltr">00966575451198 (Saudi Arabia / WhatsApp)</a>
+            <a href="mailto:ahmed.mahran@electrical-systems.org" class="en-term">ahmed.mahran@electrical-systems.org</a>
+            <a href="mailto:Ahmad.m.ghrabil@gmail.com" class="en-term">Ahmad.m.ghrabil@gmail.com</a>
+            <a href="mailto:elect.systms@gmail.com" class="en-term">elect.systms@gmail.com</a>
+            <a href="mailto:elec.systems@gmail.com" class="en-term">elec.systems@gmail.com</a>
+            <a href="mailto:ahmad.m.gh@outlook.sa" class="en-term">ahmad.m.gh@outlook.sa</a>
+          </div>
+        </div>
+
+        <div class="footer-cta-row">
+          <button type="button" id="footerPrintBtn" class="btn btn-white">
+            <span data-i18n="hero.btnPrintShort">حفظ ATS PDF</span>
+            <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer-bottom-bar">
+        <div class="footer-deploy-links">
+          <button type="button" id="openDeployGuideBtn" data-i18n="footer.deployGuide">دليل النشر وربط الدومين (GitHub Pages / DNS)</button>
+          <a href="README.md" target="_blank" rel="noopener">README.md</a>
+        </div>
+        <div data-i18n="footer.copyright">© 2026 Electrical Systems — أحمد مهران جبريل غرابيل — جميع الحقوق محفوظة.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX DIALOG ===================== -->
+  <dialog class="doc-dialog" id="lightboxDialog" aria-labelledby="lightboxTitle">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div class="dialog-title-wrap">
+          <h3 class="dialog-title" id="lightboxTitle">Document</h3>
+          <div class="dialog-meta" id="lightboxMeta"></div>
+        </div>
+        <button type="button" class="dialog-close" id="lightboxClose" aria-label="Close">×</button>
+      </div>
+      <div class="dialog-stage">
+        <div class="dialog-img-frame wm-host">
+          <img id="lightboxImg" src="" alt="" />
+          <div class="wm-overlay">
+            <img src="assets/profile/es_logo.png" alt="" />
+            <span>ELECTRICAL SYSTEMS</span>
+          </div>
+        </div>
+      </div>
+      <div class="dialog-footer">
+        <div class="dialog-nav-btns">
+          <button type="button" class="btn btn-outline-light" id="lightboxPrev" style="min-height: 38px; padding: 0 14px;">
+            <span data-i18n="lightbox.prev">السابق</span>
+          </button>
+          <span class="dialog-counter" id="lightboxCounter">1 / 1</span>
+          <button type="button" class="btn btn-outline-light" id="lightboxNext" style="min-height: 38px; padding: 0 14px;">
+            <span data-i18n="lightbox.next">التالي</span>
+          </button>
+        </div>
+        <a id="lightboxPdfBtn" href="#" target="_blank" rel="noopener" class="btn btn-orange" style="min-height: 38px; padding: 0 16px;">
+          <span data-i18n="actions.openPdf">عرض PDF الأصلي</span>
+          <span class="sq-marker sq-marker--dark" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== DEPLOY GUIDE DIALOG ===================== -->
+  <dialog class="doc-dialog" id="deployDialog" aria-labelledby="deployTitle">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <h3 class="dialog-title" id="deployTitle" data-i18n="deploy.title">دليل النشر وربط الدومين (GitHub Pages & DNS)</h3>
+        <button type="button" class="dialog-close" id="deployClose" aria-label="Close">×</button>
+      </div>
+      <div class="deploy-body" id="deployBody">
+        <!-- Populated dynamically in active language -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== ATS PRINT-ONLY RESUME SHEET ===================== -->
+  <section class="ats-print-sheet" id="atsPrintSheet" aria-hidden="true">
+    <!-- Dynamically generated in active language (AR or EN) for clean ATS PDF export -->
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
